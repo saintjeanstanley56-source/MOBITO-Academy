@@ -1,1 +1,293 @@
 
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101027">
+  <meta name="description" content="MOBITO Academy - Aprann nouvo konpetans an Kreyòl, Franse ak Anglè.">
+  <title>MOBITO Academy</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101027;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 17px 5%;
+      background: #191936;
+      border-bottom: 1px solid #303052;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: #a78bfa;
+    }
+
+    select {
+      background: #29294a;
+      color: white;
+      padding: 10px;
+      border: 1px solid #55557b;
+      border-radius: 8px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg, #38236d, #17172f);
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 7vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #ded8f5;
+      max-width: 550px;
+      margin: 0 auto 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      border: none;
+      border-radius: 9px;
+      padding: 13px 20px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+    .primary {
+      background: #8b5cf6;
+      color: white;
+    }
+
+    .secondary {
+      background: transparent;
+      border: 1px solid #b8a4ff;
+      color: white;
+    }
+
+    section {
+      padding: 40px 5%;
+    }
+
+    section h2 {
+      margin-bottom: 22px;
+      font-size: 25px;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 17px;
+    }
+
+    .course {
+      background: #1c1c38;
+      border: 1px solid #353555;
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .course .emoji {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .course h3 {
+      color: #c4b5fd;
+      margin-bottom: 8px;
+    }
+
+    .course p {
+      color: #c7c7d9;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .tag {
+      color: #a78bfa;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .about {
+      background: #191936;
+      text-align: center;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #aaaac4;
+      border-top: 1px solid #303052;
+      font-size: 13px;
+    }
+
+    button:focus, select:focus {
+      outline: 2px solid #a78bfa;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🎓 MOBITO Academy</div>
+
+  <select id="language" aria-label="Choose language">
+    <option value="ht">Kreyòl</option>
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+  </select>
+</header>
+
+<div class="hero">
+  <h1 id="welcome">Aprann jodi a, bati demen!</h1>
+
+  <p id="intro">
+    Dekouvri nouvo konpetans, aprann lang epi prepare avni ou avèk MOBITO Academy.
+  </p>
+
+  <a href="#courses" class="btn primary" id="start">Kòmanse aprann</a>
+  <a href="#about" class="btn secondary" id="more">Dekouvri nou</a>
+</div>
+
+<section id="courses">
+  <h2 id="courseTitle">📚 Eksplore kou nou yo</h2>
+
+  <div class="courses">
+
+    <div class="course">
+      <div class="emoji">🌍</div>
+      <h3 id="c1">Aprann Anglè</h3>
+      <p id="d1">Aprann pale, ekri ak konprann anglè depi nan kòmansman.</p>
+      <span class="tag">LANGUAGE</span>
+    </div>
+
+    <div class="course">
+      <div class="emoji">🇫🇷</div>
+      <h3 id="c2">Aprann Franse</h3>
+      <p id="d2">Amelyore franse ou avèk leson senp ak pratik.</p>
+      <span class="tag">LANGUAGE</span>
+    </div>
+
+    <div class="course">
+      <div class="emoji">💻</div>
+      <h3 id="c3">Enfòmatik</h3>
+      <p id="d3">Dekouvri òdinatè, entènèt ak zouti dijital.</p>
+      <span class="tag">TECHNOLOGY</span>
+    </div>
+
+    <div class="course">
+      <div class="emoji">🎨</div>
+      <h3 id="c4">Graphic Design</h3>
+      <p id="d4">Aprann kreye bèl desen ak kontni vizyèl.</p>
+      <span class="tag">DESIGN</span>
+    </div>
+
+    <div class="course">
+      <div class="emoji">🤖</div>
+      <h3 id="c5">Artificial Intelligence</h3>
+      <p id="d5">Dekouvri kijan pou itilize zouti entèlijans atifisyèl.</p>
+      <span class="tag">AI</span>
+    </div>
+
+    <div class="course">
+      <div class="emoji">💼</div>
+      <h3 id="c6">Travay sou entènèt</h3>
+      <p id="d6">Aprann konpetans pou devlope aktivite sou entènèt.</p>
+      <span class="tag">FREELANCE</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 id="aboutTitle">Poukisa MOBITO Academy?</h2>
+  <p id="aboutText">
+    Nou vle rann edikasyon ak aprantisaj dijital pi aksesib pou tout moun.
+  </p>
+</section>
+
+<footer>
+  © 2027 MOBITO Academy. All rights reserved.
+</footer>
+
+<script>
+const translations = {
+  ht: {
+    welcome: "Aprann jodi a, bati demen!",
+    intro: "Dekouvri nouvo konpetans, aprann lang epi prepare avni ou avèk MOBITO Academy.",
+    start: "Kòmanse aprann",
+    more: "Dekouvri nou",
+    courseTitle: "📚 Eksplore kou nou yo",
+    c1: "Aprann Anglè", d1: "Aprann pale, ekri ak konprann anglè depi nan kòmansman.",
+    c2: "Aprann Franse", d2: "Amelyore franse ou avèk leson senp ak pratik.",
+    c3: "Enfòmatik", d3: "Dekouvri òdinatè, entènèt ak zouti dijital.",
+    c4: "Graphic Design", d4: "Aprann kreye bèl desen ak kontni vizyèl.",
+    c5: "Entèlijans Atifisyèl", d5: "Dekouvri zouti entèlijans atifisyèl.",
+    c6: "Travay sou entènèt", d6: "Aprann konpetans pou devlope aktivite sou entènèt.",
+    aboutTitle: "Poukisa MOBITO Academy?",
+    aboutText: "Nou vle rann edikasyon ak aprantisaj dijital pi aksesib pou tout moun."
+  },
+  fr: {
+    welcome: "Apprenez aujourd'hui, construisez demain !",
+    intro: "Découvrez de nouvelles compétences, apprenez des langues et préparez votre avenir avec MOBITO Academy.",
+    start: "Commencer à apprendre",
+    more: "Nous découvrir",
+    courseTitle: "📚 Explorez nos cours",
+    c1: "Apprendre l'anglais", d1: "Apprenez à parler, écrire et comprendre l'anglais.",
+    c2: "Apprendre le français", d2: "Améliorez votre français avec des leçons pratiques.",
+    c3: "Informatique", d3: "Découvrez les ordinateurs, Internet et les outils numériques.",
+    c4: "Design graphique", d4: "Apprenez à créer des designs et du contenu visuel.",
+    c5: "Intelligence artificielle", d5: "Découvrez les outils d'intelligence artificielle.",
+    c6: "Travail en ligne", d6: "Développez vos compétences pour travailler en ligne.",
+    aboutTitle: "Pourquoi MOBITO Academy ?",
+    aboutText: "Nous voulons rendre l'éducation et l'apprentissage numérique accessibles à tous."
+  },
+  en: {
+    welcome: "Learn today, build tomorrow!",
+    intro: "Discover new skills, learn languages and prepare for your future with MOBITO Academy.",
+    start: "Start learning",
+    more: "Discover us",
+    courseTitle: "📚 Explore our courses",
+    c1: "Learn English", d1: "Learn to speak, write and understand English.",
+    c2: "Learn French", d2: "Improve your French with simple practical lessons.",
+    c3: "Computer Skills", d3: "Discover computers, the internet and digital tools.",
+    c4: "Graphic Design", d4: "Learn to create beautiful designs and visual content.",
+    c5: "Artificial Intelligence", d5: "Discover artificial intelligence tools.",
+    c6: "Online Work", d6: "Develop skills to build an online career.",
+    aboutTitle: "Why MOBITO Academy?",
+    aboutText: "We want to make education and digital learning more accessible to everyone."
+  }
+};
+
+document.getElementById("language").addEventListener("change", function() {
+  const lang = translations[this.value];
+
+  Object.keys(lang).forEach(function(key) {
+    document.getElementById(key).textContent = lang[key];
+  });
+
+  document.documentElement.lang = this.value;
+});
+</script>
+
+</body>
+</html>
