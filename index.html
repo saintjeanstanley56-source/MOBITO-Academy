@@ -1,44 +1,468 @@
-📚 KREYOL SKILL PRO
 
-Aprann jodi a, reyisi demen!
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101027">
+<meta name="description" content="KREYOL SKILL PRO - Aprann nouvo konpetans sou entènèt.">
+<title>KREYOL SKILL PRO</title>
 
-Devlope kapasite w, aprann nouvo metye epi prepare avni w avèk fòmasyon sou entènèt ki fasil pou tout moun.
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-Bouton 1: Kòmanse aprann
-Bouton 2: Dekouvri fòmasyon yo
+html {
+  scroll-behavior: smooth;
+}
 
-📚 Eksplore fòmasyon nou yo
+body {
+  font-family: Arial, sans-serif;
+  background: #101027;
+  color: #ffffff;
+  line-height: 1.6;
+}
 
-🌍 Aprann Anglè
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 5%;
+  background: #191936;
+  border-bottom: 1px solid #303052;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 
-Aprann pale, ekri epi konprann anglè avèk leson senp ak pratik.
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #a78bfa;
+}
 
-🇫🇷 Aprann Franse
+select {
+  background: #252544;
+  color: white;
+  border: 1px solid #55557a;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+}
 
-Amelyore franse w avèk leson, egzèsis ak konvèsasyon pratik.
+.hero {
+  text-align: center;
+  padding: 105px 20px;
+  background: linear-gradient(130deg, #34205e, #191936, #101027);
+}
 
-💻 Enfòmatik
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 20px;
+}
 
-Aprann itilize òdinatè, entènèt ak zouti dijital.
+.hero p {
+  font-size: 19px;
+  color: #d4d0e8;
+  max-width: 700px;
+  margin: auto;
+}
 
-🎨 Grafik ak Design
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
 
-Aprann kreye bèl desen, logo, afich ak kontni vizyèl.
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
 
-🤖 Entèlijans Atifisyèl
+.primary {
+  background: #8b5cf6;
+  color: white;
+}
 
-Dekouvri kijan pou itilize entèlijans atifisyèl pou travay pi byen.
+.secondary {
+  border: 1px solid #a78bfa;
+  color: white;
+}
 
-💼 Travay sou Entènèt
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
 
-Aprann devlope konpetans pou travay sou entènèt epi kreye opòtinite pou fè lajan.
+section {
+  padding: 65px 5%;
+}
 
-⭐ Poukisa chwazi KREYOL SKILL PRO?
+.section-title {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
 
-Nou vle rann edikasyon ak aprantisaj dijital aksesib pou tout moun, kèlkeswa kote yo ye.
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
 
-🚀 Kòmanse avni w jodi a!
+.card {
+  background: #1c1c3a;
+  border: 1px solid #393957;
+  padding: 35px;
+  border-radius: 22px;
+  transition: 0.3s;
+}
 
-Pa tann demen pou aprann yon nouvo bagay. Envesti nan tèt ou depi kounye a.
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #a78bfa;
+}
 
-© 2026 KREYOL SKILL PRO. Tout dwa rezève.
+.card .emoji {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  color: #c4b5fd;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #d0cde0;
+  margin-bottom: 20px;
+}
+
+.tag {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.about {
+  background: #191936;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 18px;
+  max-width: 750px;
+  margin: auto;
+  color: #dedbed;
+}
+
+.cta {
+  text-align: center;
+  background: linear-gradient(130deg, #34205e, #191936);
+}
+
+.cta h2 {
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  color: #dedbed;
+  margin-bottom: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaaac4;
+  border-top: 1px solid #303052;
+  font-size: 14px;
+}
+
+button:focus, select:focus, a:focus {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 15px 4%;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">📚 KREYOL SKILL PRO</div>
+
+  <select id="language" aria-label="Chwazi lang">
+    <option value="ht">Kreyòl</option>
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+  </select>
+</header>
+
+<main>
+
+<div class="hero">
+  <h1 id="welcome">Aprann jodi a, reyisi demen!</h1>
+
+  <p id="intro">
+    Devlope kapasite w, aprann nouvo metye epi prepare
+    avni w avèk fòmasyon sou entènèt ki fasil pou tout moun.
+  </p>
+
+  <div class="buttons">
+    <a href="#courses" class="btn primary" id="start">
+      Kòmanse aprann
+    </a>
+
+    <a href="#about" class="btn secondary" id="discover">
+      Dekouvri fòmasyon yo
+    </a>
+  </div>
+</div>
+
+<section id="courses">
+  <h2 class="section-title" id="courseTitle">
+    📚 Eksplore fòmasyon nou yo
+  </h2>
+
+  <div class="courses">
+
+    <div class="card">
+      <div class="emoji">🌍</div>
+      <h3 id="englishTitle">Aprann Anglè</h3>
+      <p id="englishText">
+        Aprann pale, ekri epi konprann anglè avèk leson senp ak pratik.
+      </p>
+      <span class="tag">LANGUAGE</span>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🇫🇷</div>
+      <h3 id="frenchTitle">Aprann Franse</h3>
+      <p id="frenchText">
+        Amelyore franse w avèk leson, egzèsis ak konvèsasyon pratik.
+      </p>
+      <span class="tag">LANGUAGE</span>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💻</div>
+      <h3 id="computerTitle">Enfòmatik</h3>
+      <p id="computerText">
+        Aprann itilize òdinatè, entènèt ak zouti dijital.
+      </p>
+      <span class="tag">TECHNOLOGY</span>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎨</div>
+      <h3 id="designTitle">Grafik ak Design</h3>
+      <p id="designText">
+        Aprann kreye bèl desen, logo, afich ak kontni vizyèl.
+      </p>
+      <span class="tag">DESIGN</span>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🤖</div>
+      <h3 id="aiTitle">Entèlijans Atifisyèl</h3>
+      <p id="aiText">
+        Dekouvri kijan pou itilize entèlijans atifisyèl.
+      </p>
+      <span class="tag">AI</span>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💼</div>
+      <h3 id="workTitle">Travay sou Entènèt</h3>
+      <p id="workText">
+        Aprann devlope konpetans pou travay sou entènèt epi kreye opòtinite.
+      </p>
+      <span class="tag">FREELANCE</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 id="aboutTitle">⭐ Poukisa chwazi KREYOL SKILL PRO?</h2>
+
+  <p id="aboutText">
+    Nou vle rann edikasyon ak aprantisaj dijital aksesib
+    pou tout moun, kèlkeswa kote yo ye.
+  </p>
+</section>
+
+<section class="cta">
+  <h2 id="ctaTitle">🚀 Kòmanse avni w jodi a!</h2>
+
+  <p id="ctaText">
+    Pa tann demen pou aprann yon nouvo bagay.
+    Envesti nan tèt ou depi kounye a.
+  </p>
+
+  <a href="#courses" class="btn primary" id="ctaButton">
+    Kòmanse aprann
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <p id="footerText">
+    © 2026 KREYOL SKILL PRO. Tout dwa rezève.
+  </p>
+</footer>
+
+<script>
+const translations = {
+
+ht: {
+welcome: "Aprann jodi a, reyisi demen!",
+intro: "Devlope kapasite w, aprann nouvo metye epi prepare avni w avèk fòmasyon sou entènèt ki fasil pou tout moun.",
+start: "Kòmanse aprann",
+discover: "Dekouvri fòmasyon yo",
+courseTitle: "📚 Eksplore fòmasyon nou yo",
+englishTitle: "Aprann Anglè",
+englishText: "Aprann pale, ekri epi konprann anglè avèk leson senp ak pratik.",
+frenchTitle: "Aprann Franse",
+frenchText: "Amelyore franse w avèk leson, egzèsis ak konvèsasyon pratik.",
+computerTitle: "Enfòmatik",
+computerText: "Aprann itilize òdinatè, entènèt ak zouti dijital.",
+designTitle: "Grafik ak Design",
+designText: "Aprann kreye bèl desen, logo, afich ak kontni vizyèl.",
+aiTitle: "Entèlijans Atifisyèl",
+aiText: "Dekouvri kijan pou itilize entèlijans atifisyèl.",
+workTitle: "Travay sou Entènèt",
+workText: "Aprann devlope konpetans pou travay sou entènèt epi kreye opòtinite.",
+aboutTitle: "⭐ Poukisa chwazi KREYOL SKILL PRO?",
+aboutText: "Nou vle rann edikasyon ak aprantisaj dijital aksesib pou tout moun, kèlkeswa kote yo ye.",
+ctaTitle: "🚀 Kòmanse avni w jodi a!",
+ctaText: "Pa tann demen pou aprann yon nouvo bagay. Envesti nan tèt ou depi kounye a.",
+ctaButton: "Kòmanse aprann",
+footerText: "© 2026 KREYOL SKILL PRO. Tout dwa rezève."
+},
+
+fr: {
+welcome: "Apprenez aujourd'hui, réussissez demain !",
+intro: "Développez vos compétences, apprenez de nouveaux métiers et préparez votre avenir grâce à des formations en ligne accessibles à tous.",
+start: "Commencer à apprendre",
+discover: "Découvrir les formations",
+courseTitle: "📚 Explorez nos formations",
+englishTitle: "Apprendre l'anglais",
+englishText: "Apprenez à parler, écrire et comprendre l'anglais avec des leçons simples et pratiques.",
+frenchTitle: "Apprendre le français",
+frenchText: "Améliorez votre français grâce à des leçons, des exercices et des conversations pratiques.",
+computerTitle: "Informatique",
+computerText: "Apprenez à utiliser les ordinateurs, Internet et les outils numériques.",
+designTitle: "Graphisme et Design",
+designText: "Apprenez à créer de beaux dessins, logos, affiches et contenus visuels.",
+aiTitle: "Intelligence artificielle",
+aiText: "Découvrez comment utiliser l'intelligence artificielle.",
+workTitle: "Travail en ligne",
+workText: "Développez vos compétences pour travailler en ligne et créer des opportunités.",
+aboutTitle: "⭐ Pourquoi choisir KREYOL SKILL PRO ?",
+aboutText: "Nous voulons rendre l'éducation et l'apprentissage numérique accessibles à tous, où qu'ils soient.",
+ctaTitle: "🚀 Commencez votre avenir aujourd'hui !",
+ctaText: "N'attendez pas demain pour apprendre quelque chose de nouveau. Investissez en vous dès maintenant.",
+ctaButton: "Commencer à apprendre",
+footerText: "© 2026 KREYOL SKILL PRO. Tous droits réservés."
+},
+
+en: {
+welcome: "Learn today, succeed tomorrow!",
+intro: "Develop your skills, learn new professions and prepare your future with online training accessible to everyone.",
+start: "Start learning",
+discover: "Explore our courses",
+courseTitle: "📚 Explore our courses",
+englishTitle: "Learn English",
+englishText: "Learn to speak, write and understand English with simple practical lessons.",
+frenchTitle: "Learn French",
+frenchText: "Improve your French with lessons, exercises and practical conversations.",
+computerTitle: "Computing",
+computerText: "Learn how to use computers, the internet and digital tools.",
+designTitle: "Graphic Design",
+designText: "Learn to create beautiful drawings, logos, posters and visual content.",
+aiTitle: "Artificial Intelligence",
+aiText: "Discover how to use artificial intelligence.",
+workTitle: "Online Work",
+workText: "Develop skills for working online and creating opportunities.",
+aboutTitle: "⭐ Why choose KREYOL SKILL PRO?",
+aboutText: "We want to make education and digital learning accessible to everyone, wherever they are.",
+ctaTitle: "🚀 Start building your future today!",
+ctaText: "Don't wait until tomorrow to learn something new. Invest in yourself today.",
+ctaButton: "Start learning",
+footerText: "© 2026 KREYOL SKILL PRO. All rights reserved."
+}
+
+};
+
+const languageSelect = document.getElementById("language");
+
+function changeLanguage(language) {
+  const words = translations[language];
+
+  Object.keys(words).forEach(function(key) {
+    const element = document.getElementById(key);
+
+    if (element) {
+      element.textContent = words[key];
+    }
+  });
+
+  document.documentElement.lang = language;
+}
+
+languageSelect.addEventListener("change", function() {
+  changeLanguage(this.value);
+});
+
+changeLanguage("ht");
+</script>
+
+</body>
+</html>
+
